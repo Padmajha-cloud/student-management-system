@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h1>Student Management System</h1>
+    <h2>Student Registration</h2>
+
+    <form method="POST" action="/students">
+        <label>Student ID:</label>
+        <input type="text" name="student_id" placeholder="Enter Student ID"><br><br>
+
+        <label>Student Name:</label>
+        <input type="text" name="student_name" placeholder="Enter Name"><br><br>
+        <label>Department:</label>
+        <input type="text" name="department" placeholder="Enter Department"><br><br>
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter Email"><br><br>
+        <label>Phone Number:</label>
+        
+        <input type="text" name="phone" placeholder="Enter Phone Number"><br><br>
+        <button type="submit">Add Student</button>
+</form>
+        
+    {% if student_id %}
+<h2>Student Details Added!</h2>
+<p>Student ID: {{ student_id }}</p>
+<p>Name: {{ student_name }}</p>
+<p>Department: {{ department }}</p>
+<p>Email: {{ email }}</p>
+<p>Phone: {{ phone }}</p>
+{% endif %}
+
+    <br>
+    <a href="/dashboard">Back to Dashboard</a>
+
+</body>
+</html>
